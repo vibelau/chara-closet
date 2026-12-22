@@ -17,3 +17,10 @@ for(const menu of menus) {
     if(event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open=false
   })
 }
+
+function openAnswer(){
+  const target=document.getElementById(location.hash.slice(1))
+  if(target?.matches('.faq details')) target.open=true
+}
+window.addEventListener('hashchange',openAnswer)
+openAnswer()

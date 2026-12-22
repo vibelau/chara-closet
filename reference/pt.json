@@ -1,0 +1,79 @@
+{
+  "index": [
+    "Comparar",
+    "Guia da aplicação",
+    "Editor",
+    "Verificado em",
+    "Fonte"
+  ],
+  "comparison": [
+    "Que aplicação se adapta à sua forma de vestir?",
+    "O Chara Closet permite combinar uma possível compra com a sua roupa, usar uma peça em vários estilos e registar o que decidiu não comprar. Pode fazer tudo isto gratuitamente no roupeiro local, sem conta.",
+    "Comparação da autoria da LOLITA LTD, editora do Chara Closet, com base na documentação oficial de cada aplicação. As funções e os planos podem mudar.",
+    "Porquê escolher o Chara Closet?"
+  ],
+  "whering": [
+    "O Whering também permite criar conjuntos com peças da lista de desejos. Pode convidar amigos a escolher um conjunto para si quando quiser outra opinião.",
+    "O Chara Closet também guarda a decisão. Se desistir do vestido, registe a poupança estimada. Cada moeda tem o seu total."
+  ],
+  "stylebook": [
+    "O Stylebook funciona em iPhone e iPad com sincronização por iCloud. É útil para aceder às alterações em vários dispositivos Apple.",
+    "O Chara Closet também está disponível para Android. Ao mudar de telemóvel, exporte uma cópia de segurança e verifique as peças e fotografias antes de restaurar. O roupeiro local não se sincroniza automaticamente."
+  ],
+  "acloset": [
+    "O Acloset usa IA para sugerir conjuntos com base na roupa, no tempo e na ocasião. Pode ajudar quem quer uma sugestão inicial.",
+    "No Chara Closet a escolha é sua. Mantenha a blusa e os botins em duas colagens, mude apenas o vestido e compare as silhuetas."
+  ],
+  "indyx": [
+    "O Indyx oferece ferramentas gratuitas para o roupeiro. A subscrição opcional The Feed inclui sugestões de um profissional de consultoria de imagem.",
+    "Se gosta de criar os seus conjuntos, o Chara Closet separa o dia a dia do estilo EGL com uma só ficha para os botins usados em ambos."
+  ],
+  "decision": [
+    "E depois de testar o conjunto?",
+    "Imagine um vestido de 96 £. Pode guardar a decisão e calcular mais tarde o custo por utilização."
+  ],
+  "buy": [
+    "Se comprar",
+    "Passe o vestido da lista de desejos para o roupeiro. Se já o registou, associe a compra à ficha existente para evitar duplicados."
+  ],
+  "pass": [
+    "Se desistir",
+    "Registe uma poupança estimada de 96 £ ou guarde a decisão sem preço. Este apontamento não movimenta dinheiro."
+  ],
+  "wear": [
+    "Após doze utilizações",
+    "Um vestido de 96 £ usado doze vezes custa 8 £ por utilização. O cálculo divide o preço pago pelo total de utilizações registadas. Os planos no calendário não contam."
+  ],
+  "reuse": [
+    "Posso colocar os mesmos botins em vários roupeiros?",
+    "Sim. Pode associar os botins ao roupeiro do dia a dia e ao de estilo Ouji com uma só ficha. Cada roupeiro pode ter as suas categorias."
+  ],
+  "collage": [
+    "Qual é a diferença entre colagem e detalhe do conjunto?",
+    "Antes de se vestir, mova, redimensione e sobreponha fotografias na colagem. Para mostrar o conjunto em detalhe, coloque a fotografia de corpo inteiro ao lado das peças e acessórios. A disposição é sua."
+  ],
+  "import": [
+    "Posso importar uma folha de cálculo?",
+    "Importe um ficheiro CSV, TSV, XLS ou XLSX, associe as colunas e reveja as linhas. Separe as peças que tem das que deseja. Experimente primeiro com algumas linhas."
+  ],
+  "backup": [
+    "Como mudo o roupeiro para outro telemóvel?",
+    "Crie uma cópia de segurança no aparelho antigo e verifique os avisos das fotografias. Copie o ficheiro para o novo, consulte a pré-visualização e restaure os dados. Abra alguns conjuntos e fotografias antes de apagar o original."
+  ],
+  "privacy": [
+    "As fotografias são publicadas ao adicioná-las?",
+    "Não. As fotografias do roupeiro local ficam no dispositivo. A publicação no feed exige uma ação separada. Verifique as imagens exportadas e as cópias de segurança antes de as partilhar."
+  ],
+  "travel": [
+    "Como preparo a mala com os conjuntos planeados?",
+    "Planeie os conjuntos por data e junte-os a uma coleção de viagem. Se três conjuntos usarem os mesmos botins, estes aparecem uma vez na pré-visualização da bagagem."
+  ],
+  "language": [
+    "Que idiomas estão disponíveis na aplicação?",
+    "Inglês, chinês, japonês, coreano, francês, alemão e espanhol. O guia distingue chinês simplificado e tradicional e também está disponível em italiano e português."
+  ],
+  "ai": [
+    "O Chara Closet sugere conjuntos com IA ou permite experimentar roupa virtualmente?",
+    "Não. Escolha e disponha as fotografias para comparar cores, proporções e acessórios. Consulte as medidas na tabela de tamanhos da loja."
+  ]
+}

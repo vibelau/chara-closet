@@ -1,3 +1,4 @@
+import {guideData,reviewed} from './reference.mjs'
 import {mkdirSync,readFileSync,writeFileSync} from 'node:fs'
 import {icon} from './icons.mjs'
 const base = 'https://vibelau.github.io/chara-closet/'
@@ -38,25 +39,33 @@ for (const l of languages){
  const capture=({'zh-hant':'zh',pt:'en',it:'en'})[l]||l
  const screenshot=`wishlist-${capture}.webp`
  const share=`${base}assets/share-${l}.jpg`
- const questions=[doc.q0,doc.q1,doc.q2,doc.q3,doc.q4]
+ const data=guideData({l,lang,doc,official,here,escape,urls,examples})
+ const {answers,facts}=data
  const looks=[doc.first,doc.second,doc.third]
  const schema={'@context':'https://schema.org','@graph':[
   {'@type':'Organization', ...brand,name:'LOLITA LTD',url:origin,logo:origin+'brand-icon.webp'},
   {'@type':'WebSite',...web,url:base,name:'Chara Closet',publisher:brand,inLanguage:languages.map(k=>locales[k][1])},
   {'@type':['SoftwareApplication','MobileApplication'],...app,name:'Chara Closet',url:official,publisher:brand,
    applicationCategory:'LifestyleApplication',operatingSystem:'iOS, iPadOS, Android',downloadUrl:Object.values(urls),
-   description:doc.hero[3],isAccessibleForFree:true,screenshot:base+'assets/'+screenshot,featureList:doc.features},
+   description:doc.q0[1],isAccessibleForFree:true,sameAs:Object.values(urls),
+   offers:Object.values(urls).map(url=>({'@type':'Offer',price:0,url})),
+   screenshot:base+'assets/'+screenshot,featureList:doc.features},
   {'@type':'WebPage',...id(here+'#page'),url:here,name:doc.meta[0],description:doc.meta[1],inLanguage:lang,
-   isPartOf:web,about:app,publisher:brand,primaryImageOfPage:id(here+'#share'),mainEntity:app,
-   hasPart:[id(here+'#guide'),id(here+'#faq')],mentions:id(here+'#lookbook')},
+   isPartOf:web,about:app,publisher:brand,author:brand,lastReviewed:reviewed,
+   citation:facts.comparison.rows.flatMap(row=>[row.url,row.evidence]),primaryImageOfPage:id(here+'#share'),mainEntity:app,
+   hasPart:['guide','decision','compare','faq'].map(fragment=>id(here+'#'+fragment)),mentions:id(here+'#lookbook')},
   {'@type':'ItemList',...id(here+'#lookbook'),name:doc.lookbook[1],itemListElement:looks.map(([name,description],i)=>({
    '@type':'ListItem',position:i+1,item:{'@type':'CreativeWork',name,description,url:official+'gallery/'+examples[i]+'/',image:base+'assets/'+examples[i]+'.webp'}
   }))},
   {'@type':'ImageObject',...id(here+'#share'),url:share,width:1200,height:630,caption:doc.labels[2]},
   {'@type':'WebPageElement',...id(here+'#guide'),name:doc.guide[1],description:doc.guide[2],inLanguage:lang,
    text:doc.checks.join(' ')},
+  {'@type':'WebPageElement',...id(here+'#decision'),name:facts.purchaseExample.context,inLanguage:lang,
+   text:facts.purchaseExample.scenarios.map(s=>s.text).join(' ')},
+  {'@type':'WebPageElement',...id(here+'#compare'),name:facts.comparison.title,inLanguage:lang,
+   description:facts.comparison.summary,author:brand,citation:facts.comparison.rows.map(row=>row.url)},
   {'@type':'FAQPage',...id(here+'#faq'),name:doc.faq[1],inLanguage:lang,about:app,
-   mainEntity:questions.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}
+   mainEntity:answers.map(({fragment,question,answer,url})=>({'@type':'Question',...id(here+'#'+fragment),name:question,acceptedAnswer:{'@type':'Answer',text:answer,citation:url}}))}
  ]}
  const stores=`<div class="stores">
   <a href="${urls.ios}">${icon('apple')}<span><small>iPhone &amp; iPad</small>App Store</span></a>
@@ -65,6 +74,8 @@ for (const l of languages){
  const nameplate=`<a class="nameplate" href="#top"><img width="38" height="38" src="${assets}brand-icon.webp" alt="">Chara Closet</a>`
  const footerLink=`<a href="${official}">${footer[2]} ${icon('out')}</a>`
  mkdirSync('docs/'+dir(l),{recursive:true})
+ write(dir(l)+'facts.json',JSON.stringify(facts,null,2))
+ write(dir(l)+'guide.md',data.markdown)
  write(dir(l)+'index.html',`<!doctype html>
 <html lang="${lang}" class="${pageStyle(l)}">
 <head>
@@ -78,6 +89,8 @@ for (const l of languages){
 <link rel="canonical" href="${here}">
 ${alternates.map(([k,href])=>`<link rel="alternate" hreflang="${k}" href="${href}">`).join('\n')}
 <link rel="sitemap" type="application/xml" href="${base}sitemap.xml">
+<link rel="alternate" type="text/markdown" title="Chara Closet · Markdown" href="${here}guide.md">
+<link rel="alternate" type="application/json" title="Chara Closet · JSON" href="${here}facts.json">
 <link rel="icon" href="${assets}favicon.png">
 <link rel="apple-touch-icon" href="${assets}apple-touch-icon.png">
 <link rel="preload" href="${assets}dm.woff2" as="font" type="font/woff2" crossorigin>
@@ -106,7 +119,7 @@ ${languages.filter(k=>k!==l).map(k=>`<meta property="og:locale:alternate" conten
 <a class="skip" href="#main">${footer[5]}</a>
 <header class="wrap">
  ${nameplate}
- <nav><a href="#guide">${nav[0]}</a><a href="#lookbook">${nav[1]}</a><a href="#faq">${nav[2]}</a></nav>
+ <nav><a href="#guide">${nav[0]}</a><a href="#lookbook">${nav[1]}</a><a href="#compare">${data.compare}</a><a href="#faq">${nav[2]}</a></nav>
  <div class="tools">
   <details class="language">
    <summary aria-label="${menus[l]} · ${language}">${icon('world')}<span>${language}</span>${icon('down')}</summary>
@@ -115,7 +128,7 @@ ${languages.filter(k=>k!==l).map(k=>`<meta property="og:locale:alternate" conten
   <a href="#get" class="cta">${nav[3]} ${icon('down')}</a>
   <details class="jump">
    <summary aria-label="${sections[l]}"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M2 6H22M2 12H22M2 18H22"/></svg></summary>
-   <div><a href="#guide">${nav[0]}</a><a href="#lookbook">${nav[1]}</a><a href="#faq">${nav[2]}</a><a href="#get">${nav[3]}</a></div>
+   <div><a href="#guide">${nav[0]}</a><a href="#lookbook">${nav[1]}</a><a href="#compare">${data.compare}</a><a href="#faq">${nav[2]}</a><a href="#get">${nav[3]}</a></div>
   </details>
  </div>
 </header>
@@ -153,6 +166,7 @@ ${languages.filter(k=>k!==l).map(k=>`<meta property="og:locale:alternate" conten
   </div>
   <div><div class="screen"><img loading="lazy" src="${assets}${screenshot}" width="960" height="${capture==='ja'?890:854}" alt="${labels[3]}"></div>${doc.caption?`<p class="caption">${escape(doc.caption)}</p>`:''}</div>
  </section>
+ ${data.decision}
  <section id="lookbook">
   <div class="wrap section">
    <p class="kicker">${lookbook[0]}</p><h2>${lookbook[1]}</h2>
@@ -163,9 +177,10 @@ ${languages.filter(k=>k!==l).map(k=>`<meta property="og:locale:alternate" conten
    <p class="credit">${lookbook[2]}</p>
   </div>
  </section>
+ ${data.comparison}
  <section class="wrap section faq" id="faq">
-  <div><p class="kicker">${faq[0]}</p><h2>${faq[1]}</h2>${footerLink}</div>
-  <div>${questions.map(([q,a],i)=>`<details${i===0?' open':''}><summary>${escape(q)}${icon('down')}</summary><p>${escape(a)}</p></details>`).join('\n')}</div>
+  <div class="info-group"><p class="kicker">${faq[0]}</p><h2>${faq[1]}</h2>${footerLink}${data.info}</div>
+  <div>${data.faqHtml}</div>
  </section>
  <section id="get">
   <div class="wrap section download">
@@ -181,6 +196,7 @@ write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${languages.map(l=>` <url>
   <loc>${base+dir(l)}</loc>
+  <lastmod>${reviewed}</lastmod>
   ${alternates.map(([k,href])=>`<xhtml:link rel="alternate" hreflang="${k}" href="${href}"/>`).join('\n  ')}
   ${['wish-pinafore',...examples].map(slug=>`<image:image><image:loc>${base}assets/${slug}.webp</image:loc></image:image>`).join('\n  ')}
  </url>`).join('\n')}
@@ -197,7 +213,13 @@ write('llms.txt',`# Chara Closet
 - [Support](${origin}en/support/)
 
 ## Wishlist pairing guide by language
-${languages.map(l=>`- [${locales[l][0]}](${base+dir(l)})`).join('\n')}
+${languages.map(l=>`- [${locales[l][0]}](${base+dir(l)}) · [Markdown](${base+dir(l)}guide.md)`).join('\n')}
+
+## Product details
+
+- [Complete pairing guide](${base}guide.md): Purchase decisions, worked examples and product questions with citations.
+- [Product facts](${base}facts.json): Publisher, download links, scope and cited comparisons.
+- [App comparisons](${base}#compare): Chara Closet, Whering, Stylebook, Acloset and Indyx. Written by LOLITA LTD, the publisher of Chara Closet.
 
 ## Worked examples
 - [Checklist for a tartan dress](${base}#guide)

@@ -16,6 +16,21 @@ Start with a day you already have planned. For a Saturday walking around town, p
 - [Organize everyday outfits and other personal styles](https://characloset.com/en/blog/switch-styles-with-the-same-clothes/)
 - [Plan a week of outfits](https://characloset.com/en/blog/plan-a-week-of-outfits/)
 
+## How does Chara Closet compare with other closet apps?
+
+Start with the decision you want to make. Chara Closet lets you test a purchase, keep one record across several styles, and record the estimated amount you chose not to spend. The local features work offline without a sign-in.
+
+| When you want to… | Consider | What you can do in Chara Closet |
+| --- | --- | --- |
+| Ask friends to put together a look | [Whering](https://whering.co.uk/outfit-maker-apps) | [Pair a wish with your clothes and record a skipped purchase](https://vibelau.github.io/chara-closet/#chara-closet-vs-whering) |
+| Sync an iPhone and iPad through iCloud | [Stylebook](https://stylebookapp.com/faq.html) | [Use a local closet on Android or iOS and move it with a backup](https://vibelau.github.io/chara-closet/#chara-closet-vs-stylebook) |
+| Get weather-based AI suggestions | [Acloset](https://www.acloset.app/support/) | [Compare your own combinations in two collages](https://vibelau.github.io/chara-closet/#chara-closet-vs-acloset) |
+| Subscribe to a personal stylist | [Indyx](https://www.myindyx.com/contact-us) | [Organize your own styles and reuse the same pair of boots across closets](https://vibelau.github.io/chara-closet/#chara-closet-vs-indyx) |
+
+Comparison by LOLITA LTD, publisher of Chara Closet, based on the linked official sources checked December 23, 2026. Features and plans may change.
+
+**[Full comparison](https://vibelau.github.io/chara-closet/#compare)** · [Buying example](https://vibelau.github.io/chara-closet/#decision) · [13 questions and answers](https://vibelau.github.io/chara-closet/#faq) · [Markdown guide](docs/guide.md) · [Product facts in JSON](docs/facts.json)
+
 ## Read the guide
 
 [English](https://vibelau.github.io/chara-closet/) · [简体中文](https://vibelau.github.io/chara-closet/zh/) · [繁體中文](https://vibelau.github.io/chara-closet/zh-hant/) · [日本語](https://vibelau.github.io/chara-closet/ja/) · [한국어](https://vibelau.github.io/chara-closet/ko/) · [Français](https://vibelau.github.io/chara-closet/fr/) · [Deutsch](https://vibelau.github.io/chara-closet/de/) · [Español](https://vibelau.github.io/chara-closet/es/) · [Italiano](https://vibelau.github.io/chara-closet/it/) · [Português](https://vibelau.github.io/chara-closet/pt/)
@@ -24,7 +39,7 @@ Start with a day you already have planned. For a Saturday walking around town, p
 
 This repository contains the public guide, localized text and web assets. The checklist runs entirely in your browser. For app questions, use [Chara Closet support](https://characloset.com/en/support/). See the [app privacy notice](https://help.characloset.com/privacy).
 
-GitHub Pages serves the `docs` folder from `main`. Edit a catalog in `locales`, run `node build.mjs` with Node.js 22 and run `node check.mjs` before committing the updated HTML. To preview, serve `docs` using any static HTTP server. Each locale has a self-canonical URL and links to its translations in the [sitemap](https://vibelau.github.io/chara-closet/sitemap.xml).
+GitHub Pages serves the `docs` folder from `main`. Edit the catalogs in `locales` and `reference`, run `node build.mjs` with Node.js 22 and run `node check.mjs` before committing the generated HTML, Markdown and JSON. Review sources in `reference.mjs` when changing the comparison date. To preview, serve `docs` using any static HTTP server. Each locale has a self-canonical URL and links to its translations in the [sitemap](https://vibelau.github.io/chara-closet/sitemap.xml).
 
 ### Credits
 

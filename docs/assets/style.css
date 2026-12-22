@@ -216,3 +216,53 @@ footer .nameplate{font-size:21px}
 @media(max-width:920px){.jump{display:block}.tools{gap:10px}}
 @media(max-width:425px){.tools{gap:3px}.cta{padding-inline:10px}.language>div{right:-60px}}
 @media(max-width:370px){.cta{display:none}.language>div{right:-34px}}
+.decisions{padding:0 0 clamp(70px,8vw,108px)}
+.decisions h2{margin-top:0;font-size:clamp(32px,3vw,44px)}
+.decisions>p,.summary{max-width:820px;font-size:18px;line-height:1.62}
+.decisions>div{display:grid;gap:4%;grid-template-columns:repeat(3,1fr);margin-top:34px}
+.decisions article{border-top:2px solid #c88091}
+.decisions h3{font-size:25px}
+#compare{border-bottom:1px solid var(--stroke)}
+#compare h2{max-width:920px}
+table{margin:45px 0 24px;width:100%;border-collapse:collapse;text-align:left;table-layout:fixed}
+th,td{border-bottom:1px solid var(--stroke);padding:24px 25px 24px 0;vertical-align:top}
+thead th{color:var(--berry);font-size:15px;font-weight:650}
+thead th:first-child{width:23%}
+tbody th h3{font-size:clamp(22px,2vw,28px);margin:0}
+tbody th a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+td:last-child{padding-right:0}
+td:last-child p{color:var(--ink)}
+td p{line-height:1.62}
+a.source,.guide-links a{display:inline-block;font-size:13px;font-weight:550;color:var(--berry);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#dfa8b0}
+a.source{margin-top:11px;padding:3px 0}
+a.source:hover,.guide-links a:hover{text-decoration-color:currentColor}
+#compare .credit{max-width:920px;font-size:14px}
+.credit strong{font-weight:550}
+#compare tr:target,.faq details:target{background:#fff0ec}
+.guide-links{margin-top:28px;line-height:2;font-size:14px}
+.faq>.info-group{position:sticky;top:42px}
+@media(min-width:921px) and (max-width:1110px){
+ nav,.tools{gap:15px;font-size:13px}
+ .tools summary span{display:none}
+}
+@media(max-width:760px){
+ .decisions>div{grid-template-columns:1fr;gap:24px}
+ .decisions h3{font-size:22px;margin-top:16px}
+ .decisions>p,.summary{font-size:16px}
+ table,tbody,td,tbody th{display:block;width:100%;padding:0;border:0}
+ thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ table{margin:24px 0 15px}
+ tbody tr{display:block;border-top:1px solid var(--stroke);padding:24px 0}
+ td,tbody th{margin:0 0 13px}
+ td:last-child{border-left:2px solid #d49aaa;padding-left:15px;margin-bottom:0}
+ td a.source{margin-top:5px}
+ tbody th h3{font-size:23px}
+ .guide-links{margin:10px 0}
+ .faq>.info-group{position:static}
+}
+.faq summary .i{width:24px;height:24px}
+.faq>div,.guide>div,.decisions article,.examples a{min-width:0}
+.faq summary,.faq p,.guide-links,.decisions article,.examples h3{overflow-wrap:anywhere}
+@media(max-width:760px){
+  .east:lang(zh) #compare h2{font-size:clamp(27px,8.2vw,37px);text-wrap:pretty}
+}

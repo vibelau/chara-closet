@@ -1,0 +1,79 @@
+{
+  "index": [
+    "Confronto",
+    "Guida all’app",
+    "Editore",
+    "Verificato il",
+    "Fonte"
+  ],
+  "comparison": [
+    "Quale app si adatta al tuo modo di vestire?",
+    "Con Chara Closet puoi provare un acquisto con i tuoi capi, usare la stessa scheda in più stili e registrare gli acquisti a cui rinunci. Queste funzioni sono gratuite nell’armadio locale e non richiedono un account.",
+    "Confronto a cura di LOLITA LTD, editore di Chara Closet, basato sulla documentazione ufficiale delle app. Funzioni e piani possono cambiare.",
+    "Perché scegliere Chara Closet?"
+  ],
+  "whering": [
+    "Anche Whering permette di creare outfit con i capi dei desideri. Puoi invitare gli amici a comporre un look per te se vuoi un altro parere.",
+    "Chara Closet conserva anche la decisione finale. Se rinunci all’abito, annota il risparmio stimato. I totali sono separati per valuta."
+  ],
+  "stylebook": [
+    "Stylebook è disponibile per iPhone e iPad e supporta la sincronizzazione iCloud. È comodo per ritrovare le modifiche sui dispositivi Apple.",
+    "Chara Closet è disponibile anche per Android. Per cambiare telefono, esporta un backup e controlla capi e foto prima del ripristino. L’armadio locale non si sincronizza automaticamente."
+  ],
+  "acloset": [
+    "Acloset usa l’IA per proporre outfit in base a capi, meteo e occasione. Può aiutarti se cerchi un primo suggerimento.",
+    "In Chara Closet scegli tu. Mantieni la stessa camicetta e gli stessi stivaletti in due collage, cambia solo l’abito e confronta le silhouette."
+  ],
+  "indyx": [
+    "Indyx offre funzioni gratuite per l’armadio e un abbonamento facoltativo, The Feed, con proposte di uno stylist personale.",
+    "Se ti piace abbinare i capi, con Chara Closet puoi separare i look quotidiani ed EGL mantenendo una sola scheda per gli stivaletti che usi in entrambi."
+  ],
+  "decision": [
+    "Dopo la prova, cosa decidi?",
+    "Immagina un abito da 96 £. Puoi registrare la tua decisione e calcolare in seguito il costo per utilizzo."
+  ],
+  "buy": [
+    "Se lo compri",
+    "Trasferisci l’abito dai desideri all’armadio. Se è già presente, collega l’acquisto alla scheda esistente per evitare duplicati."
+  ],
+  "pass": [
+    "Se rinunci",
+    "Segna 96 £ di risparmio stimato oppure registra la decisione senza prezzo. La registrazione non comporta trasferimenti di denaro."
+  ],
+  "wear": [
+    "Dopo dodici utilizzi",
+    "Un abito da 96 £ indossato dodici volte costa 8 £ a utilizzo. Dividi il prezzo pagato per tutte le volte che hai registrato di averlo indossato. I programmi sul calendario non contano."
+  ],
+  "reuse": [
+    "Gli stessi stivaletti possono stare in più armadi?",
+    "Sì. Puoi tenerli sia nell’armadio quotidiano sia in quello Ouji con una sola scheda. Ogni armadio può avere le sue categorie."
+  ],
+  "collage": [
+    "Che differenza c’è tra collage e dettaglio del look?",
+    "Prima di vestirti puoi spostare, ridimensionare e sovrapporre le foto nel collage. Per il dettaglio, affianca alla foto a figura intera quelle di abito, scarpe e accessori. Decidi tu come disporle."
+  ],
+  "import": [
+    "Posso importare un foglio di calcolo?",
+    "Importa un file CSV, TSV, XLS o XLSX, associa le colonne e verifica le righe. Separa i capi che hai dai desideri. Prova prima con poche righe."
+  ],
+  "backup": [
+    "Come trasferisco l’armadio sul nuovo telefono?",
+    "Crea un backup sul vecchio telefono e verifica gli avvisi sulle foto. Copia il file sul nuovo dispositivo, controlla l’anteprima e ripristinalo. Apri qualche look e foto prima di eliminare l’originale."
+  ],
+  "privacy": [
+    "Le foto vengono pubblicate quando le aggiungo?",
+    "No. Le foto dell’armadio locale restano sul dispositivo. Per pubblicarle nel feed occorre un’azione separata. Controlla le immagini esportate e i backup prima di condividerli."
+  ],
+  "travel": [
+    "Come preparo la valigia partendo dagli outfit?",
+    "Pianifica i look per data e aggiungili a una raccolta di viaggio. Se tre look usano gli stessi stivaletti, nell’anteprima della valigia compariranno una sola volta."
+  ],
+  "language": [
+    "Quali lingue supporta l’app?",
+    "Inglese, cinese, giapponese, coreano, francese, tedesco e spagnolo. La guida distingue il cinese semplificato dal tradizionale ed è disponibile anche in italiano e portoghese."
+  ],
+  "ai": [
+    "Chara Closet consiglia outfit con l’IA o offre una prova virtuale?",
+    "No. Scegli e disponi le foto per confrontare colori, proporzioni e accessori. Controlla le misure nella tabella taglie del negozio."
+  ]
+}

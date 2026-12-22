@@ -1,0 +1,79 @@
+{
+  "index": [
+    "Vergleich",
+    "App-Ratgeber",
+    "Herausgeber",
+    "Geprüft am",
+    "Quelle"
+  ],
+  "comparison": [
+    "Welche App passt zu dir?",
+    "Mit Chara Closet kombinierst du neue Wünsche mit eigenen Sachen, verwaltest ein Teil in mehreren Stilen und hältst fest, was du nicht gekauft hast. Das geht kostenlos auf deinem Gerät, ganz ohne Konto.",
+    "Dieser Vergleich stammt von LOLITA LTD, dem Herausgeber von Chara Closet. Grundlage sind die offiziellen Angaben der Anbieter. Funktionen und Tarife können sich ändern.",
+    "Was spricht für Chara Closet?"
+  ],
+  "whering": [
+    "Whering kombiniert auch Teile von der Wunschliste. Du kannst Freunde einladen, dir ein Outfit zusammenzustellen. Praktisch für eine zweite Meinung.",
+    "In Chara Closet hältst du auch deine Entscheidung fest. Verzichtest du auf das Kleid, kannst du die geschätzte Ersparnis eintragen. Die Summen bleiben nach Währung getrennt."
+  ],
+  "stylebook": [
+    "Stylebook läuft auf iPhone und iPad und bietet iCloud-Synchronisierung. So kannst du auf mehreren Apple-Geräten am selben Schrank arbeiten.",
+    "Chara Closet gibt es auch für Android. Wenn du das Gerät wechselst, exportierst du eine Sicherung und prüfst vor der Wiederherstellung die Daten und Fotos. Der lokale Schrank synchronisiert sich nicht automatisch."
+  ],
+  "acloset": [
+    "Acloset schlägt mit KI Outfits passend zu deiner Kleidung, zum Wetter und zum Anlass vor. Das hilft, wenn du einen ersten Vorschlag möchtest.",
+    "In Chara Closet triffst du die Auswahl. Behalte in zwei Collagen Bluse und Stiefel bei, tausche nur das Kleid und vergleiche die Silhouetten."
+  ],
+  "indyx": [
+    "Indyx bietet kostenlose Schrankfunktionen. Mit dem optionalen Abo The Feed bekommst du persönliche Outfitideen von einem Stylingprofi.",
+    "Wenn du selbst kombinierst, kannst du in Chara Closet Alltag und EGL trennen und dasselbe Paar Stiefel über einen einzigen Eintrag in beiden Schränken nutzen."
+  ],
+  "decision": [
+    "Was kommt nach der Anprobe im Kopf?",
+    "Ein Kleid für 96 £ als Beispiel. So hältst du deine Entscheidung fest und berechnest später die Kosten pro Einsatz."
+  ],
+  "buy": [
+    "Du kaufst es",
+    "Übernimm das Kleid von der Wunschliste in den Schrank. Ist es schon erfasst, verknüpfe es mit dem vorhandenen Eintrag."
+  ],
+  "pass": [
+    "Du verzichtest",
+    "Trage geschätzte 96 £ als Ersparnis ein oder speichere die Entscheidung ohne Preis. Es wird kein Geld überwiesen."
+  ],
+  "wear": [
+    "Nach zwölf Einsätzen",
+    "Bei 96 £ und zwölf Einsätzen kostet das Kleid 8 £ pro Mal. Der Kaufpreis wird durch alle erfassten Einsätze geteilt. Kalendereinträge für geplante Outfits zählen nicht."
+  ],
+  "reuse": [
+    "Kann ein Paar Stiefel in mehreren Schränken sein?",
+    "Ja. Ordne die Stiefel zum Beispiel Alltag und Ouji zu. Ein Eintrag reicht für beide. Jeder Schrank kann eigene Kategorien haben."
+  ],
+  "collage": [
+    "Was unterscheidet Collage und Outfitübersicht?",
+    "In der Collage verschiebst, skalierst und überlagerst du Fotos, bevor du dich anziehst. Für die Übersicht stellst du ein Ganzkörperfoto neben die einzelnen Kleidungsstücke und Accessoires. Du bestimmst die Anordnung."
+  ],
+  "import": [
+    "Kann ich eine Kleiderliste importieren?",
+    "Lade eine CSV-, TSV-, XLS- oder XLSX-Datei, ordne die Spalten zu und prüfe die Zeilen. Trenne eigene Sachen von Wünschen. Teste zuerst einige wenige Zeilen."
+  ],
+  "backup": [
+    "Wie ziehe ich auf ein neues Handy um?",
+    "Erstelle auf dem alten Handy eine Sicherung und beachte Fotowarnungen. Kopiere die Datei auf das neue Gerät, prüfe die Vorschau und stelle die Daten wieder her. Öffne einige Fotos und Looks, bevor du das Original löschst."
+  ],
+  "privacy": [
+    "Werden meine Fotos automatisch veröffentlicht?",
+    "Nein. Lokale Fotos bleiben auf dem Gerät. Das Teilen im Feed ist ein separater Schritt. Prüfe exportierte Bilder und Sicherungen vor der Weitergabe auf private Fotos."
+  ],
+  "travel": [
+    "Wie entsteht aus den Plänen eine Packliste?",
+    "Plane deine Looks nach Datum und übernimm sie in eine Reisesammlung. Ein Paar Stiefel für drei Looks erscheint in der Packvorschau nur einmal."
+  ],
+  "language": [
+    "Welche Sprachen unterstützt die App?",
+    "Englisch, Chinesisch, Japanisch, Koreanisch, Französisch, Deutsch und Spanisch. Den Ratgeber gibt es auch in vereinfachtem und traditionellem Chinesisch sowie auf Italienisch und Portugiesisch."
+  ],
+  "ai": [
+    "Gibt es KI-Vorschläge oder eine virtuelle Anprobe?",
+    "Nein. Du wählst die Fotos aus und vergleichst Farben, Proportionen und Zubehör. Für die Maße nutze die Größentabelle des Anbieters."
+  ]
+}

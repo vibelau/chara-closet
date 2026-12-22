@@ -1,0 +1,79 @@
+{
+  "index": [
+    "Comparar",
+    "Guía de la app",
+    "Editor",
+    "Revisado el",
+    "Fuente"
+  ],
+  "comparison": [
+    "¿Qué app encaja con tu forma de vestir?",
+    "Con Chara Closet puedes probar una compra con tu ropa, guardar una prenda en varios estilos y registrar lo que decidiste no comprar. Las tres tareas son gratuitas en el armario local, sin cuenta.",
+    "LOLITA LTD, responsable de Chara Closet, ha preparado esta comparación a partir de la documentación oficial de cada app. Las funciones y los planes pueden cambiar.",
+    "¿Por qué elegir Chara Closet?"
+  ],
+  "whering": [
+    "Whering también permite combinar prendas de la lista de deseos. Puedes invitar a tus amigos a crear conjuntos para ti si quieres otra opinión.",
+    "En Chara Closet también queda constancia de la decisión. Si descartas el vestido, anota cuánto calculas que has ahorrado. Cada moneda tiene su propio total."
+  ],
+  "stylebook": [
+    "Stylebook funciona en iPhone y iPad y ofrece sincronización con iCloud. Es útil para ver los cambios en varios dispositivos Apple.",
+    "Chara Closet también está en Android. Al cambiar de móvil, exporta una copia de seguridad y revisa las prendas y fotos antes de restaurarla. El armario local no se sincroniza automáticamente."
+  ],
+  "acloset": [
+    "Acloset sugiere conjuntos con IA según tu ropa, el tiempo y la ocasión. Puede servirte si buscas una propuesta inicial.",
+    "En Chara Closet eliges tú. Deja la misma blusa y los mismos botines en dos collages y cambia solo el vestido para comparar las siluetas."
+  ],
+  "indyx": [
+    "Indyx ofrece funciones de armario gratuitas. Su suscripción opcional The Feed incluye ideas de un estilista personal.",
+    "Si prefieres crear tus propios conjuntos, en Chara Closet puedes separar la ropa de diario y EGL sin duplicar la ficha de los botines que usas en ambos estilos."
+  ],
+  "decision": [
+    "¿Qué haces después de combinar la prenda?",
+    "Imagina un vestido de 96 £. Puedes guardar tu decisión y calcular más adelante cuánto cuesta cada uso."
+  ],
+  "buy": [
+    "Si lo compras",
+    "Pasa el vestido de la lista de deseos al armario. Si ya lo habías añadido, enlaza la compra con la ficha existente para evitar duplicados."
+  ],
+  "pass": [
+    "Si lo descartas",
+    "Anota 96 £ de ahorro estimado o guarda la decisión sin indicar un precio. Es un apunte sin movimiento de dinero."
+  ],
+  "wear": [
+    "Después de doce usos",
+    "Si pagaste 96 £ y te pusiste el vestido doce veces, cada uso cuesta 8 £. El cálculo divide el precio pagado entre todos los usos registrados. Los planes no cuentan."
+  ],
+  "reuse": [
+    "¿Puedo guardar los mismos botines en varios armarios?",
+    "Sí. Puedes incluirlos en el armario de diario y en el de estilo Ouji con una sola ficha. Cada armario puede tener sus propias categorías."
+  ],
+  "collage": [
+    "¿Qué diferencia hay entre un collage y un desglose del look?",
+    "Antes de vestirte puedes mover, cambiar de tamaño y superponer fotos en el collage. En el desglose, coloca la foto de cuerpo entero junto a las prendas y los accesorios individuales. Tú decides cómo ordenarlos."
+  ],
+  "import": [
+    "¿Puedo importar una hoja de cálculo?",
+    "Importa un archivo CSV, TSV, XLS o XLSX, asigna las columnas y revisa las filas. Separa las prendas que tienes de tus deseos y prueba con unas pocas filas primero."
+  ],
+  "backup": [
+    "¿Cómo traslado mi armario a otro móvil?",
+    "Haz una copia de seguridad en el móvil anterior y revisa los avisos de fotos. Copia el archivo al nuevo, abre la vista previa y restáuralo. Comprueba algunas fotos y conjuntos antes de borrar el original."
+  ],
+  "privacy": [
+    "¿Mis fotos se publican al añadirlas?",
+    "No. Las fotos del armario local se quedan en el dispositivo. Publicar en el muro es una acción aparte. Revisa las imágenes exportadas y las copias de seguridad antes de compartirlas."
+  ],
+  "travel": [
+    "¿Cómo preparo la maleta con mis conjuntos previstos?",
+    "Planifica los conjuntos por fecha y añádelos a una colección de viaje. Si tres conjuntos llevan los mismos botines, en la vista previa del equipaje aparecerán una sola vez."
+  ],
+  "language": [
+    "¿En qué idiomas está la app?",
+    "Inglés, chino, japonés, coreano, francés, alemán y español. Esta guía tiene páginas distintas en chino simplificado y tradicional y también está en italiano y portugués."
+  ],
+  "ai": [
+    "¿Chara Closet sugiere conjuntos con IA o permite probarse ropa virtualmente?",
+    "No. Eliges y colocas las fotos para comparar colores, proporciones y accesorios. Consulta las medidas en la tabla de tallas de la tienda."
+  ]
+}

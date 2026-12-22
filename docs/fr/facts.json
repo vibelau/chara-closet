@@ -1,0 +1,190 @@
+{
+  "product": "Chara Closet",
+  "publisher": "LOLITA LTD",
+  "officialWebsite": "https://characloset.com/fr/",
+  "source": "https://vibelau.github.io/chara-closet/fr/",
+  "contentLanguage": "fr",
+  "reviewed": "2026-12-23",
+  "availability": {
+    "platforms": [
+      "iPhone",
+      "iPad",
+      "Android"
+    ],
+    "stores": {
+      "ios": "https://apps.apple.com/app/chara-closet/id6833483091",
+      "android": "https://play.google.com/store/apps/details?id=com.lolitafetch.app"
+    },
+    "localCloset": "Oui. Le dressing local, les envies, les collages et le calendrier fonctionnent hors ligne sans compte. L’importation depuis un lien web nécessite Internet."
+  },
+  "description": "Chara Closet est une application de dressing numérique et de planification de tenues de LOLITA LTD pour iPhone, iPad et Android. Associez une envie à vos vêtements avant d’acheter.",
+  "features": [
+    "Changer de style",
+    "Créer un collage",
+    "Retoucher les photos",
+    "Prévoir ses tenues"
+  ],
+  "checklist": {
+    "title": "Une robe, trois questions",
+    "example": "Ajoutez la photo de la robe à carreaux à vos envies. Choisissez un chemisier, des bottines et un nœud dans votre dressing. Imaginez une sortie avec cette tenue.",
+    "questions": [
+      "Ai-je un chemisier qui passe sous les bretelles ?",
+      "Puis-je marcher tout l’après-midi avec ces bottines ?",
+      "Cette robe me plaît-elle autant sans acheter un nouveau sac ?"
+    ],
+    "tip": "Si la robe exige de nouvelles bottines, ajoutez leur prix au budget de la tenue avant de vous décider."
+  },
+  "purchaseExample": {
+    "context": "Prenons une robe à 96 £. Voici comment garder une trace de votre choix et calculer ensuite le coût par utilisation.",
+    "scenarios": [
+      {
+        "title": "Vous achetez",
+        "text": "Transférez la robe de vos envies au dressing. Si une fiche existe déjà, associez-la à votre achat pour éviter un doublon.",
+        "url": "https://characloset.com/fr/questions/add-a-bought-wishlist-item-to-your-closet/"
+      },
+      {
+        "title": "Vous renoncez",
+        "text": "Saisissez une économie estimée de 96 £ ou enregistrez la décision sans prix. Cette note ne déclenche aucun transfert d’argent.",
+        "url": "https://characloset.com/fr/questions/track-skipped-clothing-purchases/"
+      },
+      {
+        "title": "Après douze utilisations",
+        "text": "Une robe à 96 £ portée douze fois revient à 8 £ par utilisation. Le prix payé est divisé par le nombre total de fois où vous l’avez portée. Les tenues prévues ne comptent pas.",
+        "url": "https://characloset.com/fr/questions/calculate-cost-per-wear/"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "title": "Une jupe, deux vestes",
+      "url": "https://characloset.com/fr/gallery/silk-skirt-outfit-ideas-red-or-black-jacket/"
+    },
+    {
+      "title": "Le velours de près",
+      "url": "https://characloset.com/fr/gallery/black-velvet-evening-dress-details/"
+    },
+    {
+      "title": "Une touche de bordeaux",
+      "url": "https://characloset.com/fr/gallery/green-christmas-day-dress-burgundy-bag/"
+    }
+  ],
+  "comparison": {
+    "title": "Quelle application choisir pour vos tenues ?",
+    "method": "Comparatif rédigé par LOLITA LTD, éditeur de Chara Closet, à partir des documents officiels de chaque service. Les fonctions et les offres peuvent évoluer.",
+    "summary": "Chara Closet permet de tester un achat avec vos vêtements, de classer une pièce dans plusieurs styles et de suivre les achats abandonnés. Ces trois usages sont gratuits sur votre appareil, sans compte.",
+    "rows": [
+      {
+        "name": "Whering",
+        "url": "https://whering.co.uk/outfit-maker-apps",
+        "fragment": "chara-closet-vs-whering",
+        "fact": "Whering permet aussi de composer des tenues avec vos envies. Vous pouvez demander à vos amis de vous habiller pour avoir un autre avis.",
+        "reason": "Chara Closet garde aussi la trace de votre décision. Si vous renoncez à la robe, notez l’économie estimée. Les totaux sont séparés par devise.",
+        "evidence": "https://characloset.com/fr/questions/track-skipped-clothing-purchases/"
+      },
+      {
+        "name": "Stylebook",
+        "url": "https://stylebookapp.com/faq.html",
+        "fragment": "chara-closet-vs-stylebook",
+        "fact": "Stylebook fonctionne sur iPhone et iPad avec la synchronisation iCloud. Un choix pratique pour retrouver vos modifications sur vos appareils Apple.",
+        "reason": "Chara Closet existe aussi sur Android. Pour changer de téléphone, exportez une sauvegarde et vérifiez les pièces et photos avant la restauration. Le dressing local ne se synchronise pas automatiquement.",
+        "evidence": "https://characloset.com/fr/questions/move-closet-to-a-new-phone/"
+      },
+      {
+        "name": "Acloset",
+        "url": "https://www.acloset.app/support/",
+        "fragment": "chara-closet-vs-acloset",
+        "fact": "Acloset propose des tenues par IA selon vos vêtements, la météo et l’occasion. Un point de départ si vous cherchez des suggestions.",
+        "reason": "Dans Chara Closet, vous choisissez les pièces. Gardez le chemisier et les bottines dans deux collages, changez seulement la robe et comparez les silhouettes.",
+        "evidence": "https://characloset.com/fr/questions/polyvore-style-outfit-sets/"
+      },
+      {
+        "name": "Indyx",
+        "url": "https://www.myindyx.com/contact-us",
+        "fragment": "chara-closet-vs-indyx",
+        "fact": "Indyx propose des outils gratuits et un abonnement facultatif, The Feed, pour recevoir les idées d’un styliste.",
+        "reason": "Si vous aimez composer vos tenues, Chara Closet permet de séparer le quotidien et les looks EGL tout en gardant une seule fiche pour les bottines communes.",
+        "evidence": "https://characloset.com/fr/questions/customize-closet-categories/"
+      }
+    ]
+  },
+  "questions": [
+    {
+      "fragment": "what-is-chara-closet",
+      "question": "Qu’est-ce que Chara Closet ?",
+      "answer": "Chara Closet est une application de dressing numérique et de planification de tenues de LOLITA LTD pour iPhone, iPad et Android. Associez une envie à vos vêtements avant d’acheter.",
+      "url": "https://characloset.com/fr/"
+    },
+    {
+      "fragment": "free-offline",
+      "question": "Peut-on utiliser Chara Closet gratuitement hors ligne ?",
+      "answer": "Oui. Le dressing local, les envies, les collages et le calendrier fonctionnent hors ligne sans compte. L’importation depuis un lien web nécessite Internet.",
+      "url": "https://characloset.com/fr/questions/use-closet-offline/"
+    },
+    {
+      "fragment": "personal-styles",
+      "question": "Puis-je séparer mes tenues de tous les jours et mes looks EGL ?",
+      "answer": "Oui. Créez un dressing pour le quotidien et un autre pour le style EGL (Elegant Gothic Lolita). Passez de l’un à l’autre pour voir uniquement les pièces du style choisi.",
+      "url": "https://characloset.com/fr/blog/switch-styles-with-the-same-clothes/"
+    },
+    {
+      "fragment": "multiple-closets",
+      "question": "Puis-je classer les mêmes bottines dans plusieurs dressings ?",
+      "answer": "Oui. Ajoutez-les par exemple aux styles quotidien et Ouji. Une fiche suffit pour les deux et chaque dressing peut avoir ses propres catégories.",
+      "url": "https://characloset.com/fr/questions/customize-closet-categories/"
+    },
+    {
+      "fragment": "collage-or-breakdown",
+      "question": "Quelle différence entre collage et détail d’une tenue ?",
+      "answer": "Avant de vous habiller, déplacez, redimensionnez et superposez des photos dans un collage. Pour détailler la tenue, placez la photo en pied à côté de la robe, des chaussures et des accessoires. Vous choisissez la disposition.",
+      "url": "https://characloset.com/fr/blog/make-an-outfit-breakdown/"
+    },
+    {
+      "fragment": "sizing",
+      "question": "Peut-on vérifier si une robe est à sa taille ?",
+      "answer": "Une photo seule ne suffit pas. Vous pouvez comparer des photos et détourer les pièces sur les appareils compatibles. Pour la taille, comparez les mesures du vendeur à celles d’une robe qui vous va.",
+      "url": "https://characloset.com/fr/blog/refine-clothing-photo-edges/"
+    },
+    {
+      "fragment": "ai-and-virtual-try-on",
+      "question": "Chara Closet propose-t-il des tenues par IA ou un essayage virtuel ?",
+      "answer": "Non. Sélectionnez et disposez vos photos pour comparer les couleurs, les proportions et les accessoires. Pour les mesures, consultez le guide des tailles du vendeur.",
+      "url": "https://characloset.com/fr/"
+    },
+    {
+      "fragment": "planned-vs-worn",
+      "question": "Une tenue prévue compte-t-elle comme portée ?",
+      "answer": "Non. Planifiez-la puis notez ce que vous avez porté. Si vous changez de chaussures au dernier moment, indiquez la paire que vous avez mise.",
+      "url": "https://characloset.com/fr/blog/plan-a-week-of-outfits/"
+    },
+    {
+      "fragment": "packing-list",
+      "question": "Comment préparer une valise à partir des tenues prévues ?",
+      "answer": "Planifiez vos tenues par date et ajoutez-les à une collection de voyage. Une paire de bottines prévue trois fois ne figure qu’une fois dans l’aperçu des bagages.",
+      "url": "https://characloset.com/fr/questions/travel-outfit-packing-list/"
+    },
+    {
+      "fragment": "spreadsheet-import",
+      "question": "Puis-je importer un tableau de vêtements ?",
+      "answer": "Importez un fichier CSV, TSV, XLS ou XLSX, associez les colonnes et vérifiez les lignes. Séparez les pièces que vous avez des envies. Faites un essai sur quelques lignes.",
+      "url": "https://characloset.com/fr/questions/import-a-clothing-spreadsheet/"
+    },
+    {
+      "fragment": "transfer-backup",
+      "question": "Comment changer de téléphone ?",
+      "answer": "Créez une sauvegarde sur l’ancien appareil et vérifiez les alertes photo. Copiez le fichier sur le nouveau téléphone, prévisualisez-le, puis restaurez-le. Ouvrez quelques tenues et photos avant d’effacer l’original.",
+      "url": "https://characloset.com/fr/questions/move-closet-to-a-new-phone/"
+    },
+    {
+      "fragment": "photos-and-privacy",
+      "question": "Ajouter une photo la rend-elle publique ?",
+      "answer": "Non. Les photos du dressing local restent sur votre appareil. La publication dans le fil est une action distincte. Vérifiez le contenu des images et sauvegardes avant de les partager.",
+      "url": "https://help.characloset.com/privacy"
+    },
+    {
+      "fragment": "app-languages",
+      "question": "Quelles langues sont disponibles dans l’application ?",
+      "answer": "Anglais, chinois, japonais, coréen, français, allemand et espagnol. Ce guide distingue le chinois simplifié du traditionnel et existe aussi en italien et en portugais.",
+      "url": "https://characloset.com/fr/questions/download-and-app-languages/"
+    }
+  ]
+}

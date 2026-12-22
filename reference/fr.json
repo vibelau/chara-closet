@@ -1,0 +1,79 @@
+{
+  "index": [
+    "Comparatif",
+    "Guide de l’application",
+    "Éditeur",
+    "Vérifié le",
+    "Source"
+  ],
+  "comparison": [
+    "Quelle application choisir pour vos tenues ?",
+    "Chara Closet permet de tester un achat avec vos vêtements, de classer une pièce dans plusieurs styles et de suivre les achats abandonnés. Ces trois usages sont gratuits sur votre appareil, sans compte.",
+    "Comparatif rédigé par LOLITA LTD, éditeur de Chara Closet, à partir des documents officiels de chaque service. Les fonctions et les offres peuvent évoluer.",
+    "Pourquoi choisir Chara Closet ?"
+  ],
+  "whering": [
+    "Whering permet aussi de composer des tenues avec vos envies. Vous pouvez demander à vos amis de vous habiller pour avoir un autre avis.",
+    "Chara Closet garde aussi la trace de votre décision. Si vous renoncez à la robe, notez l’économie estimée. Les totaux sont séparés par devise."
+  ],
+  "stylebook": [
+    "Stylebook fonctionne sur iPhone et iPad avec la synchronisation iCloud. Un choix pratique pour retrouver vos modifications sur vos appareils Apple.",
+    "Chara Closet existe aussi sur Android. Pour changer de téléphone, exportez une sauvegarde et vérifiez les pièces et photos avant la restauration. Le dressing local ne se synchronise pas automatiquement."
+  ],
+  "acloset": [
+    "Acloset propose des tenues par IA selon vos vêtements, la météo et l’occasion. Un point de départ si vous cherchez des suggestions.",
+    "Dans Chara Closet, vous choisissez les pièces. Gardez le chemisier et les bottines dans deux collages, changez seulement la robe et comparez les silhouettes."
+  ],
+  "indyx": [
+    "Indyx propose des outils gratuits et un abonnement facultatif, The Feed, pour recevoir les idées d’un styliste.",
+    "Si vous aimez composer vos tenues, Chara Closet permet de séparer le quotidien et les looks EGL tout en gardant une seule fiche pour les bottines communes."
+  ],
+  "decision": [
+    "Après l’essai, quelle décision ?",
+    "Prenons une robe à 96 £. Voici comment garder une trace de votre choix et calculer ensuite le coût par utilisation."
+  ],
+  "buy": [
+    "Vous achetez",
+    "Transférez la robe de vos envies au dressing. Si une fiche existe déjà, associez-la à votre achat pour éviter un doublon."
+  ],
+  "pass": [
+    "Vous renoncez",
+    "Saisissez une économie estimée de 96 £ ou enregistrez la décision sans prix. Cette note ne déclenche aucun transfert d’argent."
+  ],
+  "wear": [
+    "Après douze utilisations",
+    "Une robe à 96 £ portée douze fois revient à 8 £ par utilisation. Le prix payé est divisé par le nombre total de fois où vous l’avez portée. Les tenues prévues ne comptent pas."
+  ],
+  "reuse": [
+    "Puis-je classer les mêmes bottines dans plusieurs dressings ?",
+    "Oui. Ajoutez-les par exemple aux styles quotidien et Ouji. Une fiche suffit pour les deux et chaque dressing peut avoir ses propres catégories."
+  ],
+  "collage": [
+    "Quelle différence entre collage et détail d’une tenue ?",
+    "Avant de vous habiller, déplacez, redimensionnez et superposez des photos dans un collage. Pour détailler la tenue, placez la photo en pied à côté de la robe, des chaussures et des accessoires. Vous choisissez la disposition."
+  ],
+  "import": [
+    "Puis-je importer un tableau de vêtements ?",
+    "Importez un fichier CSV, TSV, XLS ou XLSX, associez les colonnes et vérifiez les lignes. Séparez les pièces que vous avez des envies. Faites un essai sur quelques lignes."
+  ],
+  "backup": [
+    "Comment changer de téléphone ?",
+    "Créez une sauvegarde sur l’ancien appareil et vérifiez les alertes photo. Copiez le fichier sur le nouveau téléphone, prévisualisez-le, puis restaurez-le. Ouvrez quelques tenues et photos avant d’effacer l’original."
+  ],
+  "privacy": [
+    "Ajouter une photo la rend-elle publique ?",
+    "Non. Les photos du dressing local restent sur votre appareil. La publication dans le fil est une action distincte. Vérifiez le contenu des images et sauvegardes avant de les partager."
+  ],
+  "travel": [
+    "Comment préparer une valise à partir des tenues prévues ?",
+    "Planifiez vos tenues par date et ajoutez-les à une collection de voyage. Une paire de bottines prévue trois fois ne figure qu’une fois dans l’aperçu des bagages."
+  ],
+  "language": [
+    "Quelles langues sont disponibles dans l’application ?",
+    "Anglais, chinois, japonais, coréen, français, allemand et espagnol. Ce guide distingue le chinois simplifié du traditionnel et existe aussi en italien et en portugais."
+  ],
+  "ai": [
+    "Chara Closet propose-t-il des tenues par IA ou un essayage virtuel ?",
+    "Non. Sélectionnez et disposez vos photos pour comparer les couleurs, les proportions et les accessoires. Pour les mesures, consultez le guide des tailles du vendeur."
+  ]
+}

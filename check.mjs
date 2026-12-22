@@ -27,7 +27,7 @@ for(const k of locales){
  assert.equal(entity('WebPage').name,m.meta[0])
  titles.add(m.meta[0]);descriptions.add(m.meta[1])
  assert.equal(entity('ItemList').itemListElement.length,3)
- assert.equal(entity('FAQPage').mainEntity.length,5)
+ assert.equal(entity('FAQPage').mainEntity.length,13)
  const body=page.split('<body')[1]
  for(const q of entity('FAQPage').mainEntity) for(const text of [q.name,q.acceptedAnswer.text]){
   assert(body.includes(text.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;')),text)
@@ -44,3 +44,21 @@ for(const k of locales){
 assert.equal(titles.size,10)
 assert.equal(descriptions.size,10)
 console.log('Verified 10 distinct static pages, links, FAQ, app identity, sharing images, sitemap and translated metadata.')
+for (const k of locales){
+ const prefix=k==='en'?'':k+'/'
+ const folder='docs/'+prefix
+ const facts=JSON.parse(read(folder+'facts.json'))
+ const guide=read(folder+'guide.md')
+ const page=read(folder+'index.html').split('<body')[1]
+ assert.equal(facts.source,base+prefix)
+ assert.equal(facts.comparison.rows.length,4)
+ assert.equal(facts.questions.length,13)
+ for(const item of [...facts.questions,...facts.comparison.rows]){
+  assert(page.includes('id="'+item.fragment+'"') && page.includes('href="'+item.url+'"'))
+  assert(guide.includes(item.url))
+  for(const str of [item.answer,item.fact,item.reason].filter(Boolean)){
+   assert(guide.includes(str) && page.includes(str.replaceAll('&','&amp;')))
+  }
+ }
+}
+console.log('Verified 130 answers, 40 cited comparisons, HTML, Markdown and JSON parity.')

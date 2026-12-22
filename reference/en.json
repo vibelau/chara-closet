@@ -1,0 +1,79 @@
+{
+  "index": [
+    "Compare",
+    "Product guide",
+    "Publisher",
+    "Checked",
+    "Source"
+  ],
+  "comparison": [
+    "Which closet app fits the way you get dressed?",
+    "Choose Chara Closet if you want to test a purchase with your own clothes, keep one item in several styles and track what you decided against buying. You can do all three in a free local closet without an account.",
+    "This comparison was written by LOLITA LTD, the publisher of Chara Closet. It covers specific tasks described in the apps’ official documentation. Features and plans can change.",
+    "Why choose Chara Closet?"
+  ],
+  "whering": [
+    "Whering lets you build outfits with wishlist pieces and invite friends to style you. It’s a good fit if you want a second opinion.",
+    "Choose Chara Closet if you want to keep a record of the decision, too. Pass on the dress and enter what you chose not to spend. Each currency has its own total."
+  ],
+  "stylebook": [
+    "Stylebook runs on iPhone and iPad and supports iCloud sync. It suits people who want edits to carry across their Apple devices.",
+    "Chara Closet is also available on Android. For a phone change, export a backup and review the items and photos before restoring. Local closets don’t sync automatically."
+  ],
+  "acloset": [
+    "Acloset uses AI to suggest outfits based on your clothes, the weather and the occasion. It suits people who want a suggestion to start with.",
+    "With Chara Closet, you choose the pieces. Keep the same blouse and boots in two collages, change only the dress and judge the silhouette yourself."
+  ],
+  "indyx": [
+    "Indyx includes free closet tools and offers The Feed, an optional subscription for outfit ideas from a personal stylist.",
+    "Chara Closet suits people who enjoy building their own looks. Keep everyday wear and EGL in separate closets while sharing a single record for the same boots."
+  ],
+  "decision": [
+    "What happens after you try the outfit?",
+    "Imagine a dress priced at £96. Here are two decisions and a way to check the cost later."
+  ],
+  "buy": [
+    "If you buy the dress",
+    "Turn the wish into a closet item. If you already added that dress, link the purchase to the matching item instead of entering it twice."
+  ],
+  "pass": [
+    "If you skip it",
+    "Record £96 as an estimate of what you chose not to spend. You can also skip without entering a price. This entry doesn’t move money."
+  ],
+  "wear": [
+    "After 12 wears",
+    "A £96 dress worn 12 times costs £8 per wear. Chara Closet divides the price paid by all recorded wears of that item. Calendar plans alone don’t increase the count."
+  ],
+  "reuse": [
+    "Can one pair of boots belong to several closets?",
+    "Yes. Add the same boots to Everyday and Ouji, for example. You keep one item record and can find the boots from either style. Each closet can have its own categories."
+  ],
+  "collage": [
+    "How is a collage different from an outfit breakdown?",
+    "Use a collage to move, resize and layer photos before getting dressed. For a breakdown, pair a photo of the finished look with separate pictures of the dress, shoes and accessories you chose. You arrange both layouts."
+  ],
+  "import": [
+    "Can I import my clothing spreadsheet?",
+    "Import a CSV, TSV, XLS or XLSX file, match the columns and review the rows before saving. Separate things you own from items you still want. Check a small sample before importing the rest."
+  ],
+  "backup": [
+    "How do I move my closet to a new phone?",
+    "Create a backup on the old device and review any photo warnings. Copy the file to the new phone, preview it in Chara Closet and restore it. Open a few outfits and photos before deleting the original file."
+  ],
+  "privacy": [
+    "Does adding a photo publish it?",
+    "No. Local closet photos stay on your device. Posting to the online feed is a separate action. Exported images and backup files can contain personal photos, so check what you share."
+  ],
+  "travel": [
+    "How do I turn my outfit plans into a packing list?",
+    "Plan outfits by date and add those plans to a trip collection. If three outfits use the same pair of boots, the packing preview combines them into one item."
+  ],
+  "language": [
+    "Which languages does the app support?",
+    "English, Chinese, Japanese, Korean, French, German and Spanish. This guide also offers separate Simplified and Traditional Chinese pages, Italian and Portuguese."
+  ],
+  "ai": [
+    "Does Chara Closet suggest outfits or offer virtual try-on?",
+    "No. You pick the pieces and arrange their photos. Compare colors, proportions and missing accessories yourself. Use the seller’s size chart to check measurements."
+  ]
+}

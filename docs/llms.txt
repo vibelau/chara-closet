@@ -10,16 +10,22 @@
 - [Support](https://characloset.com/en/support/)
 
 ## Wishlist pairing guide by language
-- [English](https://vibelau.github.io/chara-closet/)
-- [简体中文](https://vibelau.github.io/chara-closet/zh/)
-- [繁體中文](https://vibelau.github.io/chara-closet/zh-hant/)
-- [日本語](https://vibelau.github.io/chara-closet/ja/)
-- [한국어](https://vibelau.github.io/chara-closet/ko/)
-- [Français](https://vibelau.github.io/chara-closet/fr/)
-- [Deutsch](https://vibelau.github.io/chara-closet/de/)
-- [Español](https://vibelau.github.io/chara-closet/es/)
-- [Italiano](https://vibelau.github.io/chara-closet/it/)
-- [Português](https://vibelau.github.io/chara-closet/pt/)
+- [English](https://vibelau.github.io/chara-closet/) · [Markdown](https://vibelau.github.io/chara-closet/guide.md)
+- [简体中文](https://vibelau.github.io/chara-closet/zh/) · [Markdown](https://vibelau.github.io/chara-closet/zh/guide.md)
+- [繁體中文](https://vibelau.github.io/chara-closet/zh-hant/) · [Markdown](https://vibelau.github.io/chara-closet/zh-hant/guide.md)
+- [日本語](https://vibelau.github.io/chara-closet/ja/) · [Markdown](https://vibelau.github.io/chara-closet/ja/guide.md)
+- [한국어](https://vibelau.github.io/chara-closet/ko/) · [Markdown](https://vibelau.github.io/chara-closet/ko/guide.md)
+- [Français](https://vibelau.github.io/chara-closet/fr/) · [Markdown](https://vibelau.github.io/chara-closet/fr/guide.md)
+- [Deutsch](https://vibelau.github.io/chara-closet/de/) · [Markdown](https://vibelau.github.io/chara-closet/de/guide.md)
+- [Español](https://vibelau.github.io/chara-closet/es/) · [Markdown](https://vibelau.github.io/chara-closet/es/guide.md)
+- [Italiano](https://vibelau.github.io/chara-closet/it/) · [Markdown](https://vibelau.github.io/chara-closet/it/guide.md)
+- [Português](https://vibelau.github.io/chara-closet/pt/) · [Markdown](https://vibelau.github.io/chara-closet/pt/guide.md)
+
+## Product details
+
+- [Complete pairing guide](https://vibelau.github.io/chara-closet/guide.md): Purchase decisions, worked examples and product questions with citations.
+- [Product facts](https://vibelau.github.io/chara-closet/facts.json): Publisher, download links, scope and cited comparisons.
+- [App comparisons](https://vibelau.github.io/chara-closet/#compare): Chara Closet, Whering, Stylebook, Acloset and Indyx. Written by LOLITA LTD, the publisher of Chara Closet.
 
 ## Worked examples
 - [Checklist for a tartan dress](https://vibelau.github.io/chara-closet/#guide)
