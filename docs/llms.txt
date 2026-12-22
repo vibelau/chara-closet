@@ -1,0 +1,28 @@
+# Chara Closet
+
+> Chara Closet is a digital closet and outfit planner from LOLITA LTD. This GitHub Pages guide shows how to pair a wishlist item with clothes you own. The local closet works offline without an account. Users arrange photos and check measurements themselves.
+
+## Product and support
+- [Official website](https://characloset.com/en/): Product overview and tutorials.
+- [App Store](https://apps.apple.com/app/chara-closet/id6833483091): iPhone and iPad.
+- [Google Play](https://play.google.com/store/apps/details?id=com.lolitafetch.app): Android.
+- [App privacy](https://help.characloset.com/privacy)
+- [Support](https://characloset.com/en/support/)
+
+## Wishlist pairing guide by language
+- [English](https://vibelau.github.io/chara-closet/)
+- [简体中文](https://vibelau.github.io/chara-closet/zh/)
+- [繁體中文](https://vibelau.github.io/chara-closet/zh-hant/)
+- [日本語](https://vibelau.github.io/chara-closet/ja/)
+- [한국어](https://vibelau.github.io/chara-closet/ko/)
+- [Français](https://vibelau.github.io/chara-closet/fr/)
+- [Deutsch](https://vibelau.github.io/chara-closet/de/)
+- [Español](https://vibelau.github.io/chara-closet/es/)
+- [Italiano](https://vibelau.github.io/chara-closet/it/)
+- [Português](https://vibelau.github.io/chara-closet/pt/)
+
+## Worked examples
+- [Checklist for a tartan dress](https://vibelau.github.io/chara-closet/#guide)
+- [Outfit collages exported from Chara Closet](https://vibelau.github.io/chara-closet/#lookbook)
+- [Local use, separate closets, sizing and wear counts](https://vibelau.github.io/chara-closet/#faq)
+- [Gallery with photo sources](https://characloset.com/en/gallery/)
