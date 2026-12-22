@@ -67,7 +67,7 @@ export function guideData({l,lang,official,here,doc,escape,urls,examples}){
  </aside>`
  const facts={
   product:'Chara Closet',publisher:'LOLITA LTD',officialWebsite:official,source:here,contentLanguage:lang,reviewed,
-  availability:{platforms:['iPhone','iPad','Android'],stores:urls,localCloset:doc.q1[1]},
+  availability:{usDownloadPrice:{price:0,priceCurrency:'USD'},platforms:['iPhone','iPad','Android'],stores:urls,localCloset:doc.q1[1]},
   description:doc.q0[1],features:doc.features,checklist:{title:doc.guide[1],example:doc.guide[2],questions:doc.checks,tip:doc.tip},
   purchaseExample:{context:t.decision[1],scenarios:scenario},
   examples:examples.map((slug,i)=>({title:doc[['first','second','third'][i]][0],url:official+'gallery/'+slug+'/'})),
@@ -79,6 +79,8 @@ export function guideData({l,lang,official,here,doc,escape,urls,examples}){
 [Chara Closet](${here}) · LOLITA LTD · ${reviewed}
 
 ${doc.q0[1]}
+
+${t.download} · 0 USD
 
 [App Store](${urls.ios}) · [Google Play](${urls.android}) · [${doc.footer[2]}](${official})
 
@@ -118,5 +120,5 @@ ${answers.map(({fragment,question,answer,url})=>`### [${question}](${here}#${fra
 
 ${answer} [${t.index[4]}](${url})`).join('\n\n')}
 `
- return {facts,markdown,answers,compare,decision,comparison,faqHtml,info}
+ return {facts,markdown,answers,compare,decision,comparison,faqHtml,info,download:escape(t.download)}
 }

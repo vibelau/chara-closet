@@ -4,6 +4,8 @@
 
 Chara Closet은 LOLITA LTD가 만든 디지털 옷장 겸 코디 플래너예요. iPhone, iPad, Android에서 구매 전에 위시리스트 속 옷과 이미 가진 옷을 맞춰 볼 수 있어요.
 
+미국 스토어 다운로드 가격 · 0 USD
+
 [App Store](https://apps.apple.com/app/chara-closet/id6833483091) · [Google Play](https://play.google.com/store/apps/details?id=com.lolitafetch.app) · [공식 웹사이트](https://characloset.com/ko/)
 
 ## 원피스 한 벌, 세 가지 질문

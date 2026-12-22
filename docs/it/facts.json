@@ -6,6 +6,10 @@
   "contentLanguage": "it",
   "reviewed": "2026-12-23",
   "availability": {
+    "usDownloadPrice": {
+      "price": 0,
+      "priceCurrency": "USD"
+    },
     "platforms": [
       "iPhone",
       "iPad",

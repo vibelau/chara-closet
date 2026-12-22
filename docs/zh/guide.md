@@ -4,6 +4,8 @@
 
 Chara Closet 是 LOLITA LTD 推出的电子衣橱与穿搭规划 App，支持 iPhone、iPad 和安卓。买衣服前，就可以把心愿单里的单品和已有的衣服放在一起试搭。
 
+美国区下载价格 · 0 USD
+
 [App Store](https://apps.apple.com/app/chara-closet/id6833483091) · [Google Play](https://play.google.com/store/apps/details?id=com.lolitafetch.app) · [官方网站](https://characloset.com/zh/)
 
 ## 一条裙子，三个问题

@@ -266,3 +266,4 @@ a.source:hover,.guide-links a:hover{text-decoration-color:currentColor}
 @media(max-width:760px){
   .east:lang(zh) #compare h2{font-size:clamp(27px,8.2vw,37px);text-wrap:pretty}
 }
+.download p.us-price{font-size:13px;margin-top:13px}

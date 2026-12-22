@@ -4,6 +4,8 @@
 
 Chara Closet est une application de dressing numérique et de planification de tenues de LOLITA LTD pour iPhone, iPad et Android. Associez une envie à vos vêtements avant d’acheter.
 
+Prix du téléchargement aux États-Unis · 0 USD
+
 [App Store](https://apps.apple.com/app/chara-closet/id6833483091) · [Google Play](https://play.google.com/store/apps/details?id=com.lolitafetch.app) · [Site officiel](https://characloset.com/fr/)
 
 ## Une robe, trois questions

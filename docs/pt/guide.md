@@ -4,6 +4,8 @@
 
 O Chara Closet é um roupeiro digital e planeador de conjuntos da LOLITA LTD para iPhone, iPad e Android. Antes de comprar, combine as peças que deseja com a roupa que já tem.
 
+Preço de transferência nos EUA · 0 USD
+
 [App Store](https://apps.apple.com/app/chara-closet/id6833483091) · [Google Play](https://play.google.com/store/apps/details?id=com.lolitafetch.app) · [Site oficial](https://characloset.com/pt/)
 
 ## Um vestido, três perguntas

@@ -48,7 +48,7 @@ for (const l of languages){
   {'@type':['SoftwareApplication','MobileApplication'],...app,name:'Chara Closet',url:official,publisher:brand,
    applicationCategory:'LifestyleApplication',operatingSystem:'iOS, iPadOS, Android',downloadUrl:Object.values(urls),
    description:doc.q0[1],isAccessibleForFree:true,sameAs:Object.values(urls),
-   offers:Object.values(urls).map(url=>({'@type':'Offer',price:0,url})),
+   offers:Object.values(urls).map(url=>({'@type':'Offer',price:0,priceCurrency:'USD',eligibleRegion:'US',url})),
    screenshot:base+'assets/'+screenshot,featureList:doc.features},
   {'@type':'WebPage',...id(here+'#page'),url:here,name:doc.meta[0],description:doc.meta[1],inLanguage:lang,
    isPartOf:web,about:app,publisher:brand,author:brand,lastReviewed:reviewed,
@@ -184,7 +184,7 @@ ${languages.filter(k=>k!==l).map(k=>`<meta property="og:locale:alternate" conten
  </section>
  <section id="get">
   <div class="wrap section download">
-   <div><h2>${footer[0]}</h2><p>${footer[1]}</p>${stores}</div>
+   <div><h2>${footer[0]}</h2><p>${footer[1]}</p>${stores}<p class="us-price">${data.download} · 0 USD</p></div>
    <div class="codes">${[['ios','app-store','App Store'],['android','google-play','Google Play']].map(([os,file,name])=>`<a href="${urls[os]}"><img loading="lazy" width="136" height="136" src="${assets}chara-${file}.png" alt="">${name}</a>`).join('')}</div>
   </div>
  </section>
@@ -192,6 +192,7 @@ ${languages.filter(k=>k!==l).map(k=>`<meta property="og:locale:alternate" conten
 <footer class="wrap">${nameplate}<div>${footerLink}<a href="${official}support/">${footer[3]}</a><a href="${official}privacy/">${footer[4]}</a><a href="${github}">GitHub ${icon('out')}</a></div><small>© LOLITA LTD</small></footer>
 </body></html>`)
 }
+write('sitemap.txt',languages.map(l=>base+dir(l)).join('\n'))
 write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${languages.map(l=>` <url>

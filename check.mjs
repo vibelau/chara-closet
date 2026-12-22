@@ -62,3 +62,4 @@ for (const k of locales){
  }
 }
 console.log('Verified 130 answers, 40 cited comparisons, HTML, Markdown and JSON parity.')
+assert.deepEqual(new Set(read('docs/sitemap.txt').trim().split('\n')),expect)

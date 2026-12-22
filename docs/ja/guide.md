@@ -4,6 +4,8 @@
 
 Chara Closet は LOLITA LTD が提供する iPhone、iPad、Android 用のデジタルクローゼットアプリです。購入前に気になる服と手持ちの服を合わせて、コーデを考えられます。
 
+米国ストアのダウンロード価格 · 0 USD
+
 [App Store](https://apps.apple.com/app/chara-closet/id6833483091) · [Google Play](https://play.google.com/store/apps/details?id=com.lolitafetch.app) · [公式サイト](https://characloset.com/ja/)
 
 ## 一着を選ぶ、三つの質問
